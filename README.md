@@ -74,6 +74,5 @@ Cloud Architecture
 
 ## 📫 Connect With Me
 
-LinkedIn
-GitHub
-Email
+https://www.linkedin.com/in/mohd-aakib-a11015247/
+Mohdaakib1945@gmail.com
